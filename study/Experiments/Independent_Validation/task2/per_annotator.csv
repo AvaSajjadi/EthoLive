@@ -1,0 +1,16 @@
+annotator,method,videos,macro_f1
+annotator1,history_accuracy_stopping|3,19,0.8550417259401399
+annotator2,history_accuracy_stopping|3,12,0.824166869853673
+annotator3,history_accuracy_stopping|3,10,0.6502711727528115
+annotator4,history_accuracy_stopping|3,10,0.7086963968368484
+annotator5,history_accuracy_stopping|3,26,0.7417287936674999
+annotator1,calibrated_confidence_threshold|3,19,0.8539110770883894
+annotator2,calibrated_confidence_threshold|3,12,0.8046574819556774
+annotator3,calibrated_confidence_threshold|3,10,0.6439926622914732
+annotator4,calibrated_confidence_threshold|3,10,0.7001367118020917
+annotator5,calibrated_confidence_threshold|3,26,0.7085368873847852
+annotator1,fixed_delay|3,19,0.8347900458465348
+annotator2,fixed_delay|3,12,0.7841279771982647
+annotator3,fixed_delay|3,10,0.6442456495707273
+annotator4,fixed_delay|3,10,0.6979852463446443
+annotator5,fixed_delay|3,26,0.6896642683419599

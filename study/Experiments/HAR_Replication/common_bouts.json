@@ -1,0 +1,28 @@
+{
+  "calibrated_confidence_threshold": {
+    "bouts": 108,
+    "found_by_both": 105,
+    "median_latency_policy": 0.34,
+    "median_latency_fixed": 0.16,
+    "median_paired_difference": 0.06,
+    "share_later": 0.638095238095238,
+    "share_earlier": 0.3142857142857143,
+    "median_with_misses_as_late_policy": 0.39,
+    "median_with_misses_as_late_fixed": 0.16999999999999998,
+    "share_detected_within_0.2s_policy": 0.37037037037037035,
+    "share_detected_within_0.2s_fixed": 0.5462962962962963
+  },
+  "history_accuracy_stopping": {
+    "bouts": 108,
+    "found_by_both": 105,
+    "median_latency_policy": 0.48,
+    "median_latency_fixed": 0.16,
+    "median_paired_difference": 0.22000000000000003,
+    "share_later": 0.819047619047619,
+    "share_earlier": 0.08571428571428572,
+    "median_with_misses_as_late_policy": 0.49,
+    "median_with_misses_as_late_fixed": 0.16999999999999998,
+    "share_detected_within_0.2s_policy": 0.17592592592592593,
+    "share_detected_within_0.2s_fixed": 0.5462962962962963
+  }
+}

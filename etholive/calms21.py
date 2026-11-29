@@ -31,7 +31,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .quality import SUGGESTED_MIN_SCORE, flag_tracking, interpolate_short_gaps
+from .quality import SUGGESTED_MIN_SCORE, apply_preprocessing
 
 FPS = 30.0
 IMAGE_SIZE = (1024, 570)  # width, height in pixels
@@ -132,7 +132,7 @@ def load_calms21(path_or_dict, sessions=None):
     return poses, labels
 
 
-def flag_quality(poses):
+def flag_quality(poses, preprocessing="original"):
     """Quality flags with the team settings for CalMS21 (quality.py, owner: Ava).
 
     Frame size = IMAGE_SIZE, low_conf below quality.SUGGESTED_MIN_SCORE (chosen
@@ -140,8 +140,8 @@ def flag_quality(poses):
     attack and mount frames first), then short gaps filled. The result can go
     straight into features.compute_features() and basic_features().
     """
-    return interpolate_short_gaps(flag_tracking(
-        poses, frame_size=IMAGE_SIZE, score_col="score", min_score=SUGGESTED_MIN_SCORE))
+    return apply_preprocessing(poses, preprocessing, frame_size=IMAGE_SIZE, score_col="score",
+                               min_score=SUGGESTED_MIN_SCORE)
 
 
 def make_split(train_ids, test_ids, val_frac=0.2, seed=0):

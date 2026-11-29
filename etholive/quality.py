@@ -47,8 +47,13 @@ def _runs(mask):
 def flag_tracking(df, x_col="x", y_col="y", time_col="time_s",
                   group_cols=("session", "mouse", "keypoint"),
                   frame_size=None, frozen_min_frames=15, frozen_tol_px=1e-6,
-                  max_speed_px_s=None, score_col=None, min_score=None):
+                  max_speed_px_s=None, score_col=None, min_score=None, causal=False):
     """Add quality flag columns. Returns a copy; raw x/y are not changed.
+
+    causal=False (the original configuration) marks a whole frozen run, including its first
+    frames, once the run is long enough: the flag of a frame can then depend on up to
+    frozen_min_frames - 1 later frames. causal=True flags a frame only when the run up to
+    and including that frame is already long enough.
 
     low_conf is only checked when both score_col and min_score are given.
     """
@@ -88,7 +93,10 @@ def flag_tracking(df, x_col="x", y_col="y", time_col="time_s",
         for s, e in _runs(still):
             # run of still steps s..e-1 means frames s-1..e-1 have the same position
             if (e - s + 1) >= frozen_min_frames:
-                frozen[max(s - 1, 0):e] = True
+                first = max(s - 1, 0)
+                if causal:
+                    first += frozen_min_frames - 1
+                frozen[first:e] = True
         out.loc[part.index, "frozen"] = frozen
 
     out["valid"] = ~(out["missing"] | out["out_of_frame"] | out["jump"] | out["frozen"]
@@ -124,6 +132,50 @@ def interpolate_short_gaps(df, cols=("x", "y"), time_col="time_s",
             filled = v.copy()
             filled[fill] = np.interp(t[fill], t[ok], v[ok])
             out.loc[part.index, col] = filled
+        out.loc[part.index[fill], "imputed"] = True
+    return out
+
+
+PREPROCESSING = ("original_preprocessing", "causal_preprocessing")
+
+
+def apply_preprocessing(poses, preprocessing="original", **flag_kwargs):
+    """The quality step in one of two configurations.
+
+    "original" / "original_preprocessing": whole-run frozen flag, then two-sided linear filling of
+        gaps of up to 3 frames. NOT strictly causal (kept to reproduce the earlier results).
+    "causal" / "causal_preprocessing": the frozen flag uses past frames only and no gap is filled;
+        a missing point stays missing. The output for frame t depends on frames <= t.
+    """
+    mode = preprocessing.replace("_preprocessing", "")
+    if mode == "original":
+        return interpolate_short_gaps(flag_tracking(poses, **flag_kwargs))
+    if mode == "causal":
+        out = flag_tracking(poses, causal=True, **flag_kwargs)
+        out["imputed"] = False
+        return out
+    if mode == "causal_hold":
+        return hold_short_gaps(flag_tracking(poses, causal=True, **flag_kwargs))
+    raise ValueError(f"unknown preprocessing {preprocessing!r}")
+
+
+def hold_short_gaps(df, cols=("x", "y"), time_col="time_s", group_cols=("session", "mouse", "keypoint"),
+                    max_hold_frames=3):
+    """Past-only filling: a missing point repeats the last measured one for at most max_hold_frames frames.
+
+    Frame f of a gap is filled from frames before f only, whatever happens later. Filled rows get imputed=True.
+    """
+    out = df.copy()
+    out["imputed"] = False
+    for idx in _groups(out, group_cols):
+        part = out.loc[idx].sort_values(time_col)
+        missing = part[list(cols)].isna().any(axis=1).to_numpy()
+        if not missing.any():
+            continue
+        values = part[list(cols)].where(~pd.Series(missing, index=part.index), axis=0)
+        held = values.ffill(limit=max_hold_frames)
+        fill = missing & held.notna().all(axis=1).to_numpy()
+        out.loc[part.index[fill], list(cols)] = held.loc[part.index[fill]].to_numpy()
         out.loc[part.index[fill], "imputed"] = True
     return out
 

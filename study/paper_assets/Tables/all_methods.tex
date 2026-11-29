@@ -1,0 +1,24 @@
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Development} & \multicolumn{3}{c}{Task 2 (locked)} & \multicolumn{2}{c}{Task 1 test}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(l){7-8}
+Method & F1 & Delay & F1 & Delay & P90 & F1 & Delay\\
+\midrule
+Fixed delay & 0.772 & 0.100 & 0.774 & 0.100 & 0.10 & 0.849 & 0.100\\
+Fixed delay, F1 rule & 0.741 & 0.100 & 0.767 & 0.100 & 0.10 & 0.845 & 0.100\\
+Fixed delay, history posterior & 0.742 & 0.100 & 0.781 & 0.100 & 0.10 & 0.852 & 0.100\\
+Fixed delay, history posterior, F1 rule & 0.771 & 0.100 & 0.782 & 0.100 & 0.10 & 0.853 & 0.100\\
+Raw confidence threshold & 0.795 & 0.100 & 0.784 & 0.089 & 0.33 & 0.859 & 0.077\\
+Calibrated confidence threshold & 0.794 & 0.100 & 0.784 & 0.091 & 0.33 & 0.860 & 0.080\\
+Patience (stable label) & 0.769 & 0.000 & 0.773 & 0.000 & 0.00 & 0.847 & 0.000\\
+Threshold, F1 rule & 0.788 & 0.100 & 0.782 & 0.091 & 0.33 & 0.858 & 0.080\\
+State model, balanced reward & 0.763 & 0.088 & 0.777 & 0.080 & 0.33 & 0.852 & 0.066\\
+State model, uniform reward & 0.791 & 0.111 & 0.787 & 0.085 & 0.33 & 0.864 & 0.079\\
+State model, F1 utility & 0.779 & 0.098 & 0.784 & 0.075 & 0.20 & 0.860 & 0.076\\
+History regression, accuracy (primary) & 0.815 & 0.118 & 0.791 & 0.109 & 0.33 & 0.864 & 0.118\\
+History regression, accuracy, ridge & 0.794 & 0.117 & 0.786 & 0.098 & 0.33 & 0.860 & 0.104\\
+History regression, F1 utility & 0.800 & 0.108 & 0.787 & 0.065 & 0.20 & 0.859 & 0.078\\
+History regression, F1 utility, ridge & 0.774 & 0.095 & 0.782 & 0.119 & 0.33 & 0.856 & 0.142\\
+History regression, F1, history posterior & 0.753 & 0.101 & 0.785 & 0.090 & 0.33 & 0.851 & 0.099\\
+\bottomrule
+\end{tabular}

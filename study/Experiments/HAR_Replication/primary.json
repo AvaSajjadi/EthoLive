@@ -1,0 +1,41 @@
+{
+  "scored_at": "2026-11-27T05:15:25-05:00",
+  "test_subjects": 9,
+  "samples": 237469,
+  "family_a": [
+    {
+      "test": "H1 F1: primary - threshold",
+      "difference": 0.009268502601420536,
+      "ci_low": 0.0007598653913726994,
+      "ci_high": 0.018825907242172257,
+      "p_two_sided": 0.030796920307969204,
+      "p_holm": 0.030796920307969204
+    },
+    {
+      "test": "H2 F1: primary - fixed",
+      "difference": 0.02768459197955786,
+      "ci_low": 0.021045388936676533,
+      "ci_high": 0.035040172724401866,
+      "p_two_sided": 0.00019998000199980003,
+      "p_holm": 0.00039996000399960006
+    }
+  ],
+  "family_b": [
+    {
+      "test": "H3 delay: transition - other (primary)",
+      "difference": 0.2594463338718812,
+      "ci_low": 0.22506255918537396,
+      "ci_high": 0.29191926734682067,
+      "p_two_sided": 0.00019998000199980003,
+      "p_holm": 0.00039996000399960006
+    },
+    {
+      "test": "H4 onset latency: primary - fixed",
+      "difference": 0.31999999999999995,
+      "ci_low": 0.24,
+      "ci_high": 0.38,
+      "p_two_sided": 0.00019998000199980003,
+      "p_holm": 0.00039996000399960006
+    }
+  ]
+}

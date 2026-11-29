@@ -1,0 +1,25 @@
+{
+  "os": "macOS-26.6-arm64-arm-64bit",
+  "processor": "Apple M5",
+  "memory_gb": 24.0,
+  "python": "3.12.15",
+  "torch": "2.14.1",
+  "pose_device": "mps",
+  "network_and_policy_device": "cpu",
+  "torch_threads_for_networks": 1,
+  "precision": "float32",
+  "batch_size": 1,
+  "window_frames": 63,
+  "feature_buffer_frames": 180,
+  "warmup_frames": 100,
+  "measured_frames": 600,
+  "parameters_one_network": 91688,
+  "networks_total": 18,
+  "peak_resident_memory_gb": 0.7644805908203125,
+  "video": "data/raw/calms21_video/mouse064_task1_annotator1.mp4",
+  "not_measured": [
+    "camera acquisition",
+    "output hardware",
+    "GPU utilisation"
+  ]
+}

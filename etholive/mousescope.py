@@ -235,7 +235,7 @@ def load_head(path):
 
 CREDITS = ("Pose network: Ultralytics YOLO26n-pose (AGPL-3.0), fine-tuned on the MARS hand-labeled set (Caltech).",
            "Behavior labels: CalMS21 Task 1 (Sun et al., 2021).",
-           "Tracking-quality, smoothing and motion methods: ScopeScore (Sajjadi, 2026), adapted to mice.")
+           "Tracking-quality, smoothing and motion methods: ScopeScore, an unpublished surgical-instrument tracker, adapted to mice.")
 
 
 def pack(out_path, head_path, pose_weights, pose_settings):

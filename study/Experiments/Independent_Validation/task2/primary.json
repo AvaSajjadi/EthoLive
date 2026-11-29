@@ -1,0 +1,29 @@
+{
+  "set": "task2",
+  "scored_at": "2026-11-27T03:05:33-05:00",
+  "videos": 77,
+  "frames": 1535475,
+  "primary_comparisons": [
+    {
+      "comparison": "history_accuracy_stopping - calibrated_confidence_threshold",
+      "difference": 0.006379423716188937,
+      "ci_low": 0.0037490302576359685,
+      "ci_high": 0.010094121179403556,
+      "p_two_sided": 0.00019998000199980003,
+      "p_holm": 0.00039996000399960006
+    },
+    {
+      "comparison": "history_accuracy_stopping - fixed_delay",
+      "difference": 0.017069563344062066,
+      "ci_low": 0.01289959390314358,
+      "ci_high": 0.02261921705710775,
+      "p_two_sided": 0.00019998000199980003,
+      "p_holm": 0.00039996000399960006
+    }
+  ],
+  "realized_mean_delay_s": {
+    "history_accuracy_stopping": 0.10851836293872147,
+    "calibrated_confidence_threshold": 0.09054600910684533,
+    "fixed_delay": 0.1
+  }
+}

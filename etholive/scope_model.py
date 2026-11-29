@@ -265,7 +265,7 @@ def load_head(path):
 # and the credits. The pose part is read through pose_model.py (backend "scope"), the behavior part
 # through monitor_runner.build_scorer, so the rest of the program does not change.
 
-METHODS_CREDIT = "Tracking-quality, smoothing and motion methods: ScopeScore (Sajjadi, 2026)."
+METHODS_CREDIT = "Tracking-quality, smoothing and motion methods: ScopeScore, an unpublished surgical-instrument tracker."
 POSE_CREDITS = {
     "mouse": "Pose network: Ultralytics YOLO26n-pose (AGPL-3.0), fine-tuned on the MARS hand-labeled set (Caltech).",
 }

@@ -1,0 +1,22 @@
+{
+  "H1": {
+    "subjects_positive": 6,
+    "subjects": 9,
+    "exact_sign_flip_p_two_sided": 0.12109375
+  },
+  "H2": {
+    "subjects_positive": 9,
+    "subjects": 9,
+    "exact_sign_flip_p_two_sided": 0.00390625
+  },
+  "H3": {
+    "subjects_positive": 9,
+    "subjects": 9,
+    "exact_sign_flip_p_two_sided": 0.00390625
+  },
+  "H4": {
+    "subjects_positive": 9,
+    "subjects": 9,
+    "exact_sign_flip_p_two_sided": 0.00390625
+  }
+}

@@ -1,16 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this software or its results, please cite it as below. The accompanying manuscript is under review."
-title: "EthoLive: causal real-time behavior classification from animal pose"
+message: "If you use this software or its results, please cite the preprint below. It has not been peer reviewed."
+title: "EthoLive: learning under temporal information constraints"
 type: software
 authors:
   - family-names: Sajjadi
     given-names: Ava
     affiliation: "University of Massachusetts Boston"
-version: "0.4.0"
+version: "3.0.0"
+date-released: "2026-11-28"
 repository-code: "https://github.com/AvaSajjadi/EthoLive"
-keywords:
-  - animal behavior
-  - pose estimation
-  - real-time classification
-  - causal temporal convolution
-  - neuroethology
+preferred-citation:
+  type: unpublished
+  title: "When to Wait: What an Average Delay Hides in Streaming Classification"
+  authors:
+    - family-names: Sajjadi
+      given-names: Ava
+  year: 2026
+  notes: "Research preprint"
+keywords: [early classification, adaptive stopping, online classification, detection latency, evaluation]

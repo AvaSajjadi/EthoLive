@@ -1,0 +1,24 @@
+{
+  "locked_at": "2026-11-27T05:15:03-05:00",
+  "knobs": {
+    "fixed_delay": 1,
+    "calibrated_confidence_threshold": 0.8099999999999998,
+    "raw_confidence_threshold": 0.8199999999999998,
+    "patience": 0.0,
+    "uniform_reward_stopping": 0.03162277660168379,
+    "history_accuracy_stopping": 0.0,
+    "history_accuracy_stopping_ridge": 0.07943282347242822,
+    "calimera_style": 0.07719338929255236,
+    "economy_gamma_style": 0.06140924926867001
+  },
+  "sha256": {
+    "etholive/policies.py": "828b77aafd5ba827b2e45da67c25d6ea2eb8daffba49920bd191d463e29d2b33",
+    "etholive/adaptive.py": "4bc87ee73d6d7918fcc9c9b856dce45193a500ed27eafc848640be0c8de14e10",
+    "scripts/har_study.py": "d1a54906358aef2f2b4a6c934b5dc3dc9d82f740732a4d076eb494c750a7b6d8",
+    "scripts/posthoc_early_classification.py": "f4612ebfac1c651b83ea2a0261d0d58c1fe131348d960de8264dd2f46dd744ad",
+    "outputs/har/dev.npz": "e697cffe1b894552a090ce8f13b7467d2f4aaa3b365818aa5dd2a71902ae7621",
+    "outputs/har/test.npz": "f571aa77b9ad7e7e84adbb78ec57f2bd9f0e3046341f7e3ff4f2bf0b539b9184",
+    "outputs/har/policies.pkl": "3fc24de22aac4d70eec527894381abdb9bdd98e41182d597f716e946346d75ca",
+    "study/Experiments/HAR_Replication/PROTOCOL.md": "24facb4de2da55b9823c9ecebff9dc495bd71d26e9aaa24b5701cff267368305"
+  }
+}

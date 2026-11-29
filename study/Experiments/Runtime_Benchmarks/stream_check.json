@@ -1,0 +1,15 @@
+{
+  "frames": 700,
+  "warmup_frames": 100,
+  "buffer_vs_whole_max_abs_probability_difference": 1.1920928955078125e-07,
+  "buffer_vs_whole_label_agreement": 1.0,
+  "fixed_delay_3_frames:mean_settings_evaluated_per_frame": 1.0,
+  "history_accuracy_stopping:mean_settings_evaluated_per_frame": 2.348333333333333,
+  "history_accuracy_stopping:stream_matches_offline_label": 1.0,
+  "history_accuracy_stopping:stream_matches_offline_setting": 1.0,
+  "history_accuracy_stopping:mean_observation_delay_s": 0.18248388986526068,
+  "calibrated_confidence_threshold:mean_settings_evaluated_per_frame": 1.595,
+  "calibrated_confidence_threshold:stream_matches_offline_label": 1.0,
+  "calibrated_confidence_threshold:stream_matches_offline_setting": 1.0,
+  "calibrated_confidence_threshold:mean_observation_delay_s": 0.08260105448154657
+}

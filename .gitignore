@@ -32,3 +32,23 @@ paper/*.pdf
 CLAUDE.md
 .vscode/
 .idea/
+
+# manuscripts in preparation and private audits (never public)
+Publications/
+Private_Research_Audit/
+
+# small saved results that the table scripts read
+!outputs/
+outputs/*
+!outputs/paper/
+!outputs/causal/
+outputs/paper/*
+outputs/causal/*
+!outputs/paper/lookahead/
+!outputs/paper/synthetic_lag/
+!outputs/causal/lookahead/
+outputs/paper/lookahead/*
+outputs/causal/lookahead/*
+!outputs/*/*/results.csv
+!study/**/*.txt
+!paper/*.pdf

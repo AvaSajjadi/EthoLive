@@ -1,0 +1,95 @@
+[
+  {
+    "set": "activity_test",
+    "units": 9,
+    "primary_f1": 0.791333568090869,
+    "primary_mean_s": 0.09059995199373391,
+    "best_random_f1": 0.7627633749779849,
+    "best_pair_s": [
+      0.0,
+      0.1
+    ],
+    "difference": 0.028570193112884112,
+    "ci_low": 0.022133315416829006,
+    "ci_high": 0.03526786023092756,
+    "onsets": {
+      "transitions": {
+        "events": 108,
+        "primary_median_s": 0.48,
+        "primary_found": 0.9722222222222222,
+        "random_median_s": 0.13290000000000005,
+        "random_median_2.5": 0.12,
+        "random_median_97.5": 0.16,
+        "random_found": 0.9740555555555555
+      }
+    }
+  },
+  {
+    "set": "mouse_task2",
+    "units": 77,
+    "primary_f1": 0.7906111003613837,
+    "primary_mean_s": 0.10851836293872145,
+    "best_random_f1": 0.7765971325189379,
+    "best_pair_s": [
+      0.0,
+      0.2
+    ],
+    "difference": 0.014013967842445796,
+    "ci_low": 0.010578948802909355,
+    "ci_high": 0.018324425609610343,
+    "onsets": {
+      "attack": {
+        "events": 1203,
+        "primary_median_s": 0.16666666666666666,
+        "primary_found": 0.9310058187863675,
+        "random_median_s": 0.0668,
+        "random_median_2.5": 0.06666666666666667,
+        "random_median_97.5": 0.06666666666666667,
+        "random_found": 0.929871986699917
+      },
+      "mount": {
+        "events": 505,
+        "primary_median_s": 0.26666666666666666,
+        "primary_found": 0.8851485148514852,
+        "random_median_s": 0.09876666666666667,
+        "random_median_2.5": 0.06666666666666667,
+        "random_median_97.5": 0.1,
+        "random_found": 0.9022099009900992
+      }
+    }
+  },
+  {
+    "set": "mouse_task1_test",
+    "units": 19,
+    "primary_f1": 0.8636938537080613,
+    "primary_mean_s": 0.11802807709858085,
+    "best_random_f1": 0.8511982198252901,
+    "best_pair_s": [
+      0.0,
+      0.2
+    ],
+    "difference": 0.012495633882771195,
+    "ci_low": 0.008894822523745705,
+    "ci_high": 0.019358488187709688,
+    "onsets": {
+      "attack": {
+        "events": 258,
+        "primary_median_s": 0.16666666666666666,
+        "primary_found": 0.9573643410852714,
+        "random_median_s": 0.07093333333333333,
+        "random_median_2.5": 0.06666666666666667,
+        "random_median_97.5": 0.1,
+        "random_found": 0.9674496124031008
+      },
+      "mount": {
+        "events": 195,
+        "primary_median_s": 0.36666666666666664,
+        "primary_found": 0.9538461538461539,
+        "random_median_s": 0.13086666666666666,
+        "random_median_2.5": 0.1,
+        "random_median_97.5": 0.13333333333333333,
+        "random_found": 0.9794871794871794
+      }
+    }
+  }
+]

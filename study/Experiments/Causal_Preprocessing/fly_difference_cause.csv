@@ -1,0 +1,6 @@
+recording,frames,original_mode_vs_stored_frames_differ,filled_frames,frames_changed_by_causal,changed_before_any_nearby_fill,frames_changed_ahead_of_fill,median_frames_after_fill,p99_frames_after_fill
+agg3,54000,0,1,173,0,0,86.0,189.56
+agg5,54000,0,8,1079,0,6,115.0,442.22
+wild9,54000,0,141,3573,0,223,24.0,378.27999999999975
+wild11,54000,0,1025,22685,0,2066,29.0,525.1599999999999
+hyper4,54000,0,382,15488,0,697,65.0,599.0

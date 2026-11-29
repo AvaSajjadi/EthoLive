@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Policy & F1 & Mean delay & Delay, transitions & Delay, others & Bouts found & Onset latency\\
+\midrule
+Fixed 0.1\,s & 0.764 & 0.100 & 0.100 & 0.100 & 0.972 & 0.16\\
+Fixed 0.1\,s, boosted history & 0.753 & 0.100 & 0.100 & 0.100 & 0.972 & 0.26\\
+Patience & 0.754 & 0.000 & 0.000 & 0.000 & 0.981 & 0.10\\
+Raw threshold & 0.782 & 0.130 & 0.388 & 0.105 & 0.972 & 0.36\\
+Calibrated threshold & 0.782 & 0.125 & 0.383 & 0.100 & 0.981 & 0.36\\
+State model, uniform & 0.783 & 0.118 & 0.369 & 0.094 & 0.972 & 0.44\\
+History regression, ridge & 0.783 & 0.113 & 0.247 & 0.100 & 0.972 & 0.26\\
+CALIMERA-style & 0.776 & 0.121 & 0.205 & 0.113 & 0.963 & 0.31\\
+ECONOMY-style & 0.773 & 0.091 & 0.221 & 0.078 & 0.972 & 0.36\\
+History regression (primary) & 0.791 & 0.091 & 0.327 & 0.068 & 0.972 & 0.48\\
+\bottomrule
+\end{tabular}

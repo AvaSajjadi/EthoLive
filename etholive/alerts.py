@@ -11,7 +11,7 @@ An alert rule turns per-frame behavior scores into events, causally:
 This is the same rule as the streaming monitor in LiveTracker (``live_tracker.monitor``),
 reduced to what evaluation needs: no journal, no provenance, no researcher answers.
 ``tests/test_alerts.py`` checks the rule on constructed cases; the equivalence with the
-LiveTracker monitor on real validation scores is recorded in ``docs/reproducibility.md``.
+LiveTracker monitor on real validation scores is recorded in ``REPRODUCIBILITY.md``.
 """
 
 from __future__ import annotations

@@ -28,7 +28,7 @@ import pandas as pd
 from .basic_features import _to_array, basic_features
 from .features import FeatureParams, compute_features
 from .flyvsfly import FLIES, FRAME_SIZE, KEYPOINTS, TORSO_KEYPOINTS
-from .quality import flag_tracking, interpolate_short_gaps
+from .quality import apply_preprocessing
 from .scopescore_mouse import CENTER, START, TIP
 from .filters import smooth_dataframe
 
@@ -49,6 +49,7 @@ class FlyParams:
     edge_margin_px: float = 2.0                                   # ScopeScore's 8 px on a 1024 px picture, scaled
     edge_cap_px: float | None = None                              # cap the edge distance (a bigger arena than training)
     frame_size: tuple = FRAME_SIZE
+    preprocessing: str = "original"                               # or "causal" (quality.apply_preprocessing)
     motion: dict = field(default_factory=lambda: dict(FLY_MOTION))
     tip_motion: bool = False                                      # head ("tip") motion features: tried, not kept
 
@@ -57,8 +58,8 @@ class FlyParams:
 
 
 def flag_quality(poses, p):
-    return interpolate_short_gaps(flag_tracking(poses, frame_size=p.frame_size, score_col="score", min_score=0.5,
-                                                frozen_min_frames=10 ** 9))
+    return apply_preprocessing(poses, p.preprocessing, frame_size=p.frame_size, score_col="score", min_score=0.5,
+                               frozen_min_frames=10 ** 9)
 
 
 # --- tip first -----------------------------------------------------------------------------

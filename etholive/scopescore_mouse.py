@@ -1,6 +1,6 @@
 """More ScopeScore methods, adapted to mice (new file).
 
-ScopeScore (Sajjadi, 2026, manuscript submitted; a surgical-instrument tracker whose methods are re-written here for animals) tracks a surgical tool as three points: the
+ScopeScore, an unpublished surgical-instrument tracker tracks a surgical tool as three points: the
 tip T (the working end), the start S (the trocar end) and the center C, inside a circular field of
 view. Its per-frame geometry and its smoothing carry over to a mouse seen from above: the nose is
 the working end, the tail base is the trocar end, the spine is the tool's shaft and the camera
@@ -60,6 +60,7 @@ class ScopeParams:
     center: dict = field(default_factory=lambda: dict(CENTER))    # ears, neck, hips
     edge_margin_px: float = 8.0                                   # ScopeScore's --tip-edge-margin
     image_size: tuple = IMAGE_SIZE
+    preprocessing: str = "original"                               # or "causal" (quality.apply_preprocessing)
 
     def to_dict(self):
         return asdict(self)
@@ -220,7 +221,7 @@ def session_features(poses, p=None):
     p = p or ScopeParams()
     if p.swap_fix:
         poses = fix_nose_tail_swaps(poses)
-    flags = flag_quality(poses)
+    flags = flag_quality(poses, p.preprocessing)
     motion = compute_features(flags, torso_keypoints=TORSO_KEYPOINTS)
     shape = smooth_keypoints(flags, p) if p.keypoint_smoothing else flags
     feats = basic_features(shape).merge(

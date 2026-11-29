@@ -1,0 +1,4 @@
+annotator,method,videos,macro_f1
+task1,history_accuracy_stopping|3,19,0.8636938537080613
+task1,calibrated_confidence_threshold|3,19,0.8600146359300481
+task1,fixed_delay|3,19,0.8494560376656349

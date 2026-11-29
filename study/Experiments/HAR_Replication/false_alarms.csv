@@ -1,0 +1,4 @@
+method,predicted_transition_runs,false_runs,false_runs_per_labelled_hour,false_runs_of_at_least_0.2s,transition_sample_precision,transition_sample_recall
+fixed_delay,1817,1442,1093.0268792979296,236,0.5357222594329092,0.6830020399449689
+calibrated_confidence_threshold,1834,1373,1040.725315725421,199,0.5715503215309522,0.6999383272451255
+history_accuracy_stopping,2273,1672,1267.3654245396242,165,0.5948244293445091,0.69353384885431

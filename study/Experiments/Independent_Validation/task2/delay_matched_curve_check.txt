@@ -1,0 +1,53 @@
+primary budget 1: delay 0.0371 s, F1 0.7894
+    calibrated_confidence_threshold    at same delay 0.7827 (bracket 0.037-0.042)  diff +0.0066  best at <= delay 0.7827
+    raw_confidence_threshold           at same delay 0.7822 (bracket 0.036-0.040)  diff +0.0072  best at <= delay 0.7821
+    uniform_reward_stopping            at same delay 0.7875 (bracket 0.024-0.054)  diff +0.0019  best at <= delay 0.7870
+    history_accuracy_stopping_ridge    at same delay 0.7833 (bracket 0.031-0.042)  diff +0.0061  best at <= delay 0.7827
+    history_f1_stopping                at same delay 0.7856 (bracket 0.036-0.038)  diff +0.0037  best at <= delay 0.7856
+    tabular_f1_stopping                at same delay 0.7835 (bracket 0.023-0.039)  diff +0.0059  best at <= delay 0.7799
+    patience                           at same delay 0.7759 (bracket 0.000-0.107)  diff +0.0135  best at <= delay 0.7734
+    fixed_delay                        at same delay 0.7734 (bracket 0.000-0.100)  diff +0.0159  best at <= delay 0.7734
+    fixed_delay_history                at same delay 0.7754 (bracket 0.000-0.100)  diff +0.0140  best at <= delay 0.7722
+primary budget 2: delay 0.0739 s, F1 0.7905
+    calibrated_confidence_threshold    at same delay 0.7843 (bracket 0.071-0.077)  diff +0.0063  best at <= delay 0.7843
+    raw_confidence_threshold           at same delay 0.7840 (bracket 0.072-0.078)  diff +0.0066  best at <= delay 0.7839
+    uniform_reward_stopping            at same delay 0.7876 (bracket 0.072-0.077)  diff +0.0030  best at <= delay 0.7883
+    history_accuracy_stopping_ridge    at same delay 0.7851 (bracket 0.065-0.075)  diff +0.0054  best at <= delay 0.7848
+    tabular_f1_stopping                at same delay 0.7845 (bracket 0.059-0.075)  diff +0.0060  best at <= delay 0.7844
+    patience                           at same delay 0.7783 (bracket 0.000-0.107)  diff +0.0122  best at <= delay 0.7734
+    fixed_delay                        at same delay 0.7735 (bracket 0.000-0.100)  diff +0.0170  best at <= delay 0.7734
+    fixed_delay_history                at same delay 0.7786 (bracket 0.000-0.100)  diff +0.0120  best at <= delay 0.7722
+primary budget 3: delay 0.1085 s, F1 0.7906
+    calibrated_confidence_threshold    at same delay 0.7843 (bracket 0.105-0.112)  diff +0.0063  best at <= delay 0.7843
+    raw_confidence_threshold           at same delay 0.7840 (bracket 0.108-0.115)  diff +0.0066  best at <= delay 0.7841
+    uniform_reward_stopping            at same delay 0.7863 (bracket 0.108-0.110)  diff +0.0043  best at <= delay 0.7883
+    history_accuracy_stopping_ridge    at same delay 0.7857 (bracket 0.098-0.112)  diff +0.0049  best at <= delay 0.7856
+    tabular_f1_stopping                at same delay 0.7839 (bracket 0.093-0.111)  diff +0.0067  best at <= delay 0.7845
+    patience                           at same delay 0.7806 (bracket 0.107-0.227)  diff +0.0100  best at <= delay 0.7806
+    fixed_delay                        at same delay 0.7740 (bracket 0.100-0.200)  diff +0.0166  best at <= delay 0.7735
+    fixed_delay_history                at same delay 0.7809 (bracket 0.100-0.200)  diff +0.0097  best at <= delay 0.7808
+primary budget 6: delay 0.1281 s, F1 0.7906
+    calibrated_confidence_threshold    at same delay 0.7839 (bracket 0.128-0.136)  diff +0.0067  best at <= delay 0.7843
+    raw_confidence_threshold           at same delay 0.7839 (bracket 0.122-0.130)  diff +0.0067  best at <= delay 0.7841
+    uniform_reward_stopping            at same delay 0.7861 (bracket 0.121-0.130)  diff +0.0045  best at <= delay 0.7883
+    history_accuracy_stopping_ridge    at same delay 0.7859 (bracket 0.127-0.142)  diff +0.0047  best at <= delay 0.7859
+    tabular_f1_stopping                at same delay 0.7830 (bracket 0.111-0.137)  diff +0.0076  best at <= delay 0.7845
+    patience                           at same delay 0.7815 (bracket 0.107-0.227)  diff +0.0091  best at <= delay 0.7806
+    fixed_delay                        at same delay 0.7751 (bracket 0.100-0.200)  diff +0.0155  best at <= delay 0.7735
+    fixed_delay_history                at same delay 0.7811 (bracket 0.100-0.200)  diff +0.0095  best at <= delay 0.7808
+best anywhere on curve balanced_reward_stopping           F1 0.7790 at 0.012 s
+best anywhere on curve calibrated_confidence_threshold    F1 0.7843 at 0.098 s
+best anywhere on curve calibrated_threshold_f1rule        F1 0.7831 at 0.065 s
+best anywhere on curve fixed_delay                        F1 0.7798 at 0.333 s
+best anywhere on curve fixed_delay_f1rule                 F1 0.7763 at 0.333 s
+best anywhere on curve fixed_delay_history                F1 0.7833 at 0.500 s
+best anywhere on curve fixed_delay_history_f1rule         F1 0.7840 at 0.500 s
+best anywhere on curve history_accuracy_stopping          F1 0.7907 at 0.100 s
+best anywhere on curve history_accuracy_stopping_ridge    F1 0.7859 at 0.156 s
+best anywhere on curve history_f1_stopping                F1 0.7867 at 0.065 s
+best anywhere on curve history_f1_stopping_historypost    F1 0.7858 at 0.043 s
+best anywhere on curve history_f1_stopping_ridge          F1 0.7822 at 0.132 s
+best anywhere on curve patience                           F1 0.7868 at 0.380 s
+best anywhere on curve raw_confidence_threshold           F1 0.7841 at 0.083 s
+best anywhere on curve tabular_f1_stopping                F1 0.7845 at 0.075 s
+best anywhere on curve uniform_reward_stopping            F1 0.7883 at 0.054 s

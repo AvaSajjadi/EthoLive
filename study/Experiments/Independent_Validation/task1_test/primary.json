@@ -1,0 +1,29 @@
+{
+  "set": "task1_test",
+  "scored_at": "2026-11-27T03:06:19-05:00",
+  "videos": 19,
+  "frames": 261518,
+  "primary_comparisons": [
+    {
+      "comparison": "history_accuracy_stopping - calibrated_confidence_threshold",
+      "difference": 0.0036792177780131663,
+      "ci_low": -0.002091199828206089,
+      "ci_high": 0.009779268346411765,
+      "p_two_sided": 0.1877812218778122,
+      "p_holm": 0.1877812218778122
+    },
+    {
+      "comparison": "history_accuracy_stopping - fixed_delay",
+      "difference": 0.014237816042426354,
+      "ci_low": 0.00938324636245563,
+      "ci_high": 0.021556213414119757,
+      "p_two_sided": 0.00019998000199980003,
+      "p_holm": 0.00039996000399960006
+    }
+  ],
+  "realized_mean_delay_s": {
+    "history_accuracy_stopping": 0.11802807709858086,
+    "calibrated_confidence_threshold": 0.07964257399745588,
+    "fixed_delay": 0.1
+  }
+}

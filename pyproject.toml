@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "etholive"
-version = "0.4.0"
+version = "3.0.0"
 description = "Causal real-time behavior classification from animal pose (mouse and fly)"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -24,7 +24,7 @@ dependencies = [
 video = ["opencv-python-headless>=4.8,<5", "ultralytics>=8.3,<9"]
 # figures for the paper
 figures = ["matplotlib>=3.8,<4"]
-dev = ["pytest>=8,<10"]
+dev = ["pytest>=8,<10", "opencv-python-headless>=4.8,<5"]        # a few tests prepare images
 
 [tool.setuptools.packages.find]
 include = ["etholive*"]
